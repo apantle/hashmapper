@@ -1,5 +1,7 @@
 [![Build Status](https://travis-ci.org/apantle/hashmapper.svg?branch=master)](https://travis-ci.org/apantle/hashmapper)  [![Maintainability](https://api.codeclimate.com/v1/badges/5fa613bc0b87e5975a6a/maintainability)](https://codeclimate.com/github/apantle/hashmapper/maintainability) [![Test Coverage](https://api.codeclimate.com/v1/badges/5fa613bc0b87e5975a6a/test_coverage)](https://codeclimate.com/github/apantle/hashmapper/test_coverage)
 
+[Documentación en español](README.es.md)
+
 # Objective
 
 This is a minimalistic library aimed to reuse logic
